@@ -1,7 +1,8 @@
 Zoomy Open Platform
-1, Common
+
+1, basic info
 HTTP/HTTPS
-http://wifimanage.zoomy-media.com:8980
+http://camp.zoomy-media.com:8080
 
 得到获权码部分(Flow chart)
 属性(Property)	类型(type)	注释(Note)
