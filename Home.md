@@ -1,64 +1,9 @@
 Zoomy Open Platform
 
-1, basic info
-HTTP/HTTPS
-http://camp.zoomy-media.com:8080
-
-得到获权码部分(Flow chart)
-属性(Property)	类型(type)	注释(Note)
-id	int(11)	主键，自增(Primary key, since the increase)
-key	varchar(80)	权限码，唯一(Permissions code, unique)
-type	Int(4)	类型(type)（1 agent，2 shop ,3mac ）
-agent	varchar(100)	用户id(agent id)
-shop	varchar(100)	用户id(shop id)
-crt_time	datetime	创建时间(Created)
-upd_time	datetime	修改时间(Modified)
-mac	varchar(100)	用户id(mac id)
-crt_id	Int(11)	创建人id
-name	varchar(50)	用户名
-tf_file_competence
-
-
-
-2, Get Auth code(Interface)
-1.	获取权码接口(Get the right code Interface)
-此部分由商在 zms 》wifi file模块手动给每个需要上传文件（视频，新闻）的添加虚拟账号，和得到获权码，再将名称和获权码(即密码)给具体的虚拟用户
-界面如图：(暂不支持用户名修改)
- 
-
-
-
-
-
-
-
-	类型(type)	
-id	int(11)	主键，自增(Primary key, since the increase)
-name	varchar(50)	文件名称(file name)
-url	varchar(255)	文件所在路径(location)
-crt_time	datetime	创建时间(Created)
-comkey	varchar(80)	获权码(Eligible for the right code)
-final_place	varchar(255)	文件更新新位置 (File updates Location)
-state	Int(11)	状态（1文件有效(Effective)，0已无效(Invalid)）
-version_code	Int(11)	版本号
-upd_time	datetime	
-file_size	bigint(20)	
-md5	varchar(100)	
-更新文件部分(update file) tf_file_update
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**1, Add/Edit one resource**
+URL:
+http://wifimanage.zoomy-media.com:8080/wifi/file/saveOrUpdate.action
+Parameters:
 
 
 	基本信息(Basic Information)
